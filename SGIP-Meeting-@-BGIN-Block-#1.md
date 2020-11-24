@@ -19,7 +19,7 @@
 
 1. Introduction: https://docs.google.com/presentation/d/1vY125E56BCSYgSDl9gKC8U8g2hXwcdbBtSfepqFUuB8/edit?usp=sharing
 1. Key Management WS: https://drive.google.com/file/d/1YWN3-Yl0X190R56RNd1b0i0vPgK9Rodx/view?usp=sharing
-1. DeFi: https://drive.google.com/file/d/1nUbPbLz_1OkSP7-lzRz5kP4xwQmQM_iq/view?pli=1
+1. DeFi: https://drive.google.com/file/d/1yJtFkZ92T_VcqoT1Acytw_K6XtJXEmC8/view?usp=sharing
 1. FATF: (TBD)
 1. CA Blockcahin WG: (TBD)
 

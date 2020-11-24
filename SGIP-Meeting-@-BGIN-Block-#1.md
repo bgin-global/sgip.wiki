@@ -18,10 +18,10 @@
 # Presentations
 
 1. Introduction: https://docs.google.com/presentation/d/1vY125E56BCSYgSDl9gKC8U8g2hXwcdbBtSfepqFUuB8/edit?usp=sharing
-1. Key Managmenet WS: (TBD)
-1. DeFi: (TBD)
+1. Key Management WS: https://drive.google.com/file/d/1YWN3-Yl0X190R56RNd1b0i0vPgK9Rodx/view?usp=sharing
+1. DeFi: https://drive.google.com/file/d/1nUbPbLz_1OkSP7-lzRz5kP4xwQmQM_iq/view?pli=1
 1. FATF: (TBD)
-1. CA Blockcahin WG (TBD)
+1. CA Blockcahin WG: (TBD)
 
 # Documents
 
@@ -30,7 +30,7 @@
     * Centralized Custody: https://docs.google.com/document/d/1snx4ZW4TXEueUsBT7fFiVwDwmyfZlGggMW2Yc6Wgm0Y/edit
 * DeFi
     * https://docs.google.com/document/d/1Tko_ERfXBpb8XE4BjvBHVWduFKcq_pIwIriSVZwu_Ic/edit?usp=sharing
-* [ToR] Terms of refernece for SGIP https://github.com/bgin-global/sgip/blob/master/draft_ToR.md
+* [ToR] Terms of reference for SGIP https://github.com/bgin-global/sgip/blob/master/draft_ToR.md
 
 
 # Call-in Information

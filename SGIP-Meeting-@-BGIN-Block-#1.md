@@ -1,4 +1,6 @@
-# SGIP Meeting @ BGIN Block #1
+# Date and Time
+
+2020-11-24 13:30 UTC - 15:00 UTC
 
 # Agenda
 

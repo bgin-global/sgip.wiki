@@ -11,7 +11,7 @@
     1. DEFI etc. (Senshi) 
     1. Governance aspect (Brian Cute)
 1. FATF Travel Rules discussion (Shin’ichiro)  15 min
-1. Report from CA Blockchain Working Group on Digital Identity 10 min
+1. Report from CA Blockchain Working Group on Digital Identity (Jason Albert) 10 min
 
 1. Next steps 10 min 
 
